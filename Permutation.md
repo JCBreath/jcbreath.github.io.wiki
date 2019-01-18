@@ -17,3 +17,4 @@ But we have to make everything after B in ascending order.
 We can do sort.
 Since it should be in descending order already, we can simply swap front `nums[2]` and `nums[4]`
 
+For any descending sequence, like `[5,4,3,2,1]`, do swap `5` and `1`, `4` and `2`, using two iterators from front and end to complete iteration.
